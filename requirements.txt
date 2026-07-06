@@ -1,0 +1,42 @@
+# ============================================================
+# Multi-Model RAG Intelligent Office Assistant - Dependencies
+# Python >= 3.10
+# pip install -r requirements.txt
+# ============================================================
+
+# ── LangChain 生态 ───────────────────────────────────────────
+langchain>=0.3.20
+langchain-core>=0.3.40
+langchain-community>=0.3.19
+langchain-openai>=0.3.8
+langchain-text-splitters>=0.3.7
+
+# ── 向量数据库 ───────────────────────────────────────────────
+faiss-cpu>=1.9.0
+
+# ── 多模型 SDK ───────────────────────────────────────────────
+openai>=1.60.0              # OpenAI / DeepSeek / 豆包(兼容)
+zhipuai>=2.1.0              # 智谱 GLM 官方 SDK
+dashscope>=1.21.0           # 通义千问 官方 SDK
+volcengine-python-sdk>=1.0.0  # 火山引擎 (豆包)
+
+# ── 文档解析 ─────────────────────────────────────────────────
+pypdf>=5.0.0                # PDF 解析
+python-docx>=1.1.2          # DOCX 解析
+markdown>=3.7               # Markdown 解析
+chardet>=5.2.0              # 编码检测
+
+# ── 工具库 ───────────────────────────────────────────────────
+python-dotenv>=1.0.1        # 环境变量管理
+tiktoken>=0.8.0             # Token 计数
+rich>=13.9.0                # 终端美化
+tenacity>=9.0.0             # 重试机制
+httpx>=0.28.0               # HTTP 客户端
+
+# ── 数据校验 ─────────────────────────────────────────────────
+pydantic>=2.10.0            # 数据模型校验
+pydantic-settings>=2.7.0    # 环境变量管理
+
+# ── 开发 / 测试 ──────────────────────────────────────────────
+pytest>=8.3.0               # 测试框架
+pytest-asyncio>=0.25.0      # 异步测试

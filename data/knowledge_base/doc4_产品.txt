@@ -1,0 +1,10 @@
+# SmartOffice产品手册
+
+## 核心功能
+AI文档管理、智能日程、自动报告、知识库问答。
+
+## 定价
+基础版99元/月(10人10GB)，专业版299元/月(50人100GB)，企业版999元/月(不限)。
+
+## 技术栈
+React+TypeScript前端，Python FastAPI后端，PostgreSQL+Redis，Docker+K8s部署。
